@@ -1,34 +1,35 @@
 <Project>
-	<PropertyGroup>
-		<!-- Enable central package management, https://learn.microsoft.com/en-us/nuget/consume-packages/Central-Package-Management -->
-		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
-		<CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
-	</PropertyGroup>
-	<ItemGroup Label="Pins">
-	</ItemGroup>
-	<ItemGroup>
-		<PackageVersion Include="Microsoft.Extensions.Options" Version="10.0.15"/>
-		<PackageVersion Include="AutoFixture" Version="5.0.0-rc.1"/>
-		<PackageVersion Include="AutoFixture.Xunit3" Version="5.0.0-rc.1"/>
-		<PackageVersion Include="Dapper" Version="2.1.100"/>
-		<PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.0"/>
-		<PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.12.0"/>
-		<PackageVersion Include="StrongTypedId" Version="2.7.0"/>
-		<PackageVersion Include="xunit.v3" Version="4.0.3"/>
-		<PackageVersion Include="xunit.v3.extensibility.core" Version="4.0.3"/>
-		<PackageVersion Include="xunit.v3.assert" Version="4.0.3"/>
-		<PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0"/>
-		<PackageVersion Include="Testcontainers.MySql" Version="4.17.0"/>
-		<PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0"/>
-		<PackageVersion Include="Testcontainers.MsSql" Version="4.17.0"/>
-		<PackageVersion Include="NSubstitute" Version="6.2.0"/>
-		<PackageVersion Include="System.Text.Json" Version="11.0.0"/>
-		<PackageVersion Include="MySql.Data" Version="26.10.0"/>
-		<PackageVersion Include="NetTopologySuite" Version="2.6.0"/>
-		<PackageVersion Include="NetTopologySuite.IO.SqlServerBytes" Version="2.1.0"/>
-		<PackageVersion Include="Npgsql" Version="11.0.0"/>
-		<PackageVersion Include="Npgsql.NetTopologySuite" Version="11.0.0"/>
-		<PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0"/>
-		<PackageVersion Include="Microsoft.SqlServer.SqlManagementObjects" Version="181.46.0"/>
-	</ItemGroup>
+  <PropertyGroup>
+    <!-- Enable central package management, https://learn.microsoft.com/en-us/nuget/consume-packages/Central-Package-Management -->
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
+  </PropertyGroup>
+  <ItemGroup Label="Pins">
+    <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.1" />
+    <PackageVersion Include="AutoFixture" Version="5.0.0-rc.1" />
+    <PackageVersion Include="AutoFixture.Xunit3" Version="5.0.0-rc.1" />
+    <PackageVersion Include="Dapper" Version="2.1.100" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageVersion Include="StrongTypedId" Version="2.7.0" />
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <PackageVersion Include="xunit.v3.extensibility.core" Version="4.0.4" />
+    <PackageVersion Include="xunit.v3.assert" Version="4.0.4" />
+    <PackageVersion Include="Microsoft.Testing.Extensions.CodeCoverage" Version="18.12.0" />
+    <PackageVersion Include="Testcontainers.MySql" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0" />
+    <PackageVersion Include="Testcontainers.MsSql" Version="4.17.0" />
+    <PackageVersion Include="NSubstitute" Version="6.2.0" />
+    <PackageVersion Include="System.Text.Json" Version="11.0.1" />
+    <PackageVersion Include="MySql.Data" Version="26.10.0" />
+    <PackageVersion Include="NetTopologySuite" Version="2.6.0" />
+    <PackageVersion Include="NetTopologySuite.IO.SqlServerBytes" Version="2.1.0" />
+    <PackageVersion Include="Npgsql" Version="11.0.0" />
+    <PackageVersion Include="Npgsql.NetTopologySuite" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Data.SqlClient" Version="8.0.0" />
+    <PackageVersion Include="Microsoft.SqlServer.SqlManagementObjects" Version="181.48.0" />
+  </ItemGroup>
 </Project>
